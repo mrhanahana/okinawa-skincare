@@ -22,8 +22,7 @@ section .content-wrap {
 /* キャンペーン
 ---------------------------*/
 section.home-campaign {
-  padding-top: fluid(40, 80);
-  padding-bottom: fluid(80, 120);
+  padding-block: fluid(40, 80);
   overflow: hidden;
   background: #f5f5f5;
 
@@ -84,6 +83,20 @@ section.home-campaign {
     }
   }
 }
+/* 症例
+---------------------------*/
+section.case {
+  padding-bottom: fluid(80, 120);
+  overflow: hidden;
+
+  .case {
+    &__wrap {
+      max-width: 90%;
+      margin: 0 auto;
+    }
+  }
+}
+
 /* 施術メニュー共通
 ---------------------------*/
 section.home-search {

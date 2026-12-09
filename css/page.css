@@ -23,8 +23,7 @@ section .content-wrap .common-inner {
 /* キャンペーン
 ---------------------------*/
 section.home-campaign {
-  padding-top: clamp(4rem, 2.5142857143rem + 3.8095238095vw, 8rem);
-  padding-bottom: clamp(8rem, 6.5142857143rem + 3.8095238095vw, 12rem);
+  padding-block: clamp(4rem, 2.5142857143rem + 3.8095238095vw, 8rem);
   overflow: hidden;
   background: #f5f5f5;
   /* スライダー */
@@ -74,6 +73,17 @@ section.home-campaign .campaign__wrap #index_campaign_slider_top.slick-initializ
 }
 #index_campaign_slider_top .item a.link .top_area {
   margin-top: 0;
+}
+
+/* 症例
+---------------------------*/
+section.case {
+  padding-bottom: clamp(8rem, 6.5142857143rem + 3.8095238095vw, 12rem);
+  overflow: hidden;
+}
+section.case .case__wrap {
+  max-width: 90%;
+  margin: 0 auto;
 }
 
 /* 施術メニュー共通

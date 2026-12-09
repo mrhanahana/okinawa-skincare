@@ -42,7 +42,13 @@ get_header();
     wp_reset_query(); ?>
   </div>
 </section>
-
+<section class="case">
+  <div class="case__wrap">
+    <h2 class="heading center gold">Case</h2>
+    <!-- LightWidget WIDGET -->
+    <script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="//lightwidget.com/widgets/989e322f50165478b454b91227a5a00a.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
+  </div>
+</section>
 <section class="home-search fadeUpTrigger">
   <div class="content-wrap">
     <h2 class="heading">Menu</h2>

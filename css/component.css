@@ -171,9 +171,22 @@
   padding-bottom: 60px;
   letter-spacing: 0.03em;
 }
-
 .heading.gold {
   color: #c9ab53;
+}
+.heading.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  text-align: center;
+}
+.heading.center::before, .heading.center::after {
+  content: "";
+  flex: 1 1 auto;
+  max-width: 100%;
+  height: 1px;
+  background-color: currentColor;
 }
 
 .heading-en {

@@ -42,13 +42,14 @@ get_header();
     wp_reset_query(); ?>
   </div>
 </section>
+<!--
 <section class="case">
   <div class="case__wrap">
     <h2 class="heading center gold">Case</h2>
-    <!-- LightWidget WIDGET -->
-    <script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="//lightwidget.com/widgets/989e322f50165478b454b91227a5a00a.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
-  </div>
+<script src="https://cdn.lightwidget.com/widgets/lightwidget.js"></script><iframe src="//lightwidget.com/widgets/989e322f50165478b454b91227a5a00a.html" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
+</div>
 </section>
+-->
 <section class="home-search fadeUpTrigger">
   <div class="content-wrap">
     <h2 class="heading">Menu</h2>
@@ -254,6 +255,7 @@ get_header();
         <h3 class="rich_font">肌に寄り添い、美しさを育む。<br />
           安心と上質を備えた美容医療を。</h3>
         <p>当院では、レーザー治療専門医が患者様一人ひとりのお悩みやご希望に寄り添い、丁寧なカウンセリングをもとに、適切な美容医療をご提案します。</p>
+        <p>不要な施術や高額なプランを無理におすすめすることや、強引な勧誘は一切ございません。</p>
         <p>美容皮膚科から医療脱毛まで、効果と安全性に配慮した多彩な施術をご用意。さまざまな肌のお悩みに、ワンストップでお応えします。</p>
         <p>院内はプライバシーに配慮した完全個室です。周囲を気にせず、心からくつろいで施術を受けていただける、上質で居心地の良い空間を整えています。</p>
         <a href="/about/" class="button-more right mt50">Read More</a>
